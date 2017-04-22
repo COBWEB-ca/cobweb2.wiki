@@ -71,9 +71,8 @@ Most of the agents do not stay in one spot, they move large distances in mostly 
 
 ## Test experiment: [swarm-on.xml](examples/swarm-on.xml)
 The setup is the same as control, except with the following swarm effect:
-Agent 1 gains more energy from other food when 1 or more Agent 1s are within 4 gridcells
-110% energy with 3 nearby agents
-120% energy with 10 nearby agents
+
+Agent 1 gains more energy from other food when 1 or more Agent 1s are within 4 gridcells, 110% energy with 3 nearby agents, 120% energy with 10 nearby agents.
 
 #### Swarm Tab
 Agent 1 Swarm Agent 1
